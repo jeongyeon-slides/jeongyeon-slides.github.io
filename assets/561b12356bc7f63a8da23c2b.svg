@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="410" viewBox="0 0 552 410" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"><line x1="125.0" y1="200.0" x2="184.0" y2="200.0" stroke="#8a94a3" stroke-width="3"/>
+<polygon points="199.0,200.0 183.0,207.2 183.0,192.8" fill="#8a94a3"/>
+<line x1="322.1" y1="218.0" x2="411.9" y2="218.0" stroke="#c0562b" stroke-width="4"/>
+<polygon points="429.9,218.0 410.9,226.6 410.9,209.4" fill="#c0562b"/>
+<line x1="429.9" y1="182.0" x2="340.1" y2="182.0" stroke="#c0562b" stroke-width="4"/>
+<polygon points="322.1,182.0 341.1,173.4 341.1,190.6" fill="#c0562b"/>
+<circle cx="62" cy="200" r="58" fill="#eef3fb" stroke="#23478b" stroke-width="3"/>
+<circle cx="262" cy="200" r="58" fill="#fbeee8" stroke="#c0562b" stroke-width="3"/>
+<circle cx="490" cy="200" r="58" fill="#fbeee8" stroke="#c0562b" stroke-width="3"/>
+<text x="376" y="305" font-size="25" fill="#c0562b" text-anchor="middle" font-weight="400">둘 사이만 오가며</text>
+<text x="376" y="339" font-size="25" fill="#c0562b" text-anchor="middle" font-weight="400">확률이 갇힌다</text></svg>

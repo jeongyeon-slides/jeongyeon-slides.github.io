@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="410" viewBox="0 0 552 410" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"><line x1="139.1" y1="96.7" x2="346.8" y2="173.1" stroke="#8a94a3" stroke-width="3"/>
+<polygon points="360.9,178.3 343.4,179.5 348.3,166.0" fill="#8a94a3"/>
+<line x1="139.1" y1="303.3" x2="346.8" y2="226.9" stroke="#8a94a3" stroke-width="3"/>
+<polygon points="360.9,221.7 348.3,234.0 343.4,220.5" fill="#8a94a3"/>
+<line x1="80.0" y1="138.0" x2="80.0" y2="247.0" stroke="#8a94a3" stroke-width="3"/>
+<polygon points="80.0,262.0 72.8,246.0 87.2,246.0" fill="#8a94a3"/>
+<circle cx="80" cy="75" r="58" fill="#eef3fb" stroke="#23478b" stroke-width="3"/>
+<circle cx="80" cy="325" r="58" fill="#eef3fb" stroke="#23478b" stroke-width="3"/>
+<circle cx="420" cy="200" r="58" fill="#fbeee8" stroke="#c0562b" stroke-width="3"/>
+<text x="420" y="215.8" font-size="44" fill="#c0562b" text-anchor="middle" font-weight="700">?</text>
+<text x="420" y="305" font-size="25" fill="#c0562b" text-anchor="middle" font-weight="400">나가는 링크가 없어</text>
+<text x="420" y="339" font-size="25" fill="#c0562b" text-anchor="middle" font-weight="400">확률이 사라진다</text></svg>
